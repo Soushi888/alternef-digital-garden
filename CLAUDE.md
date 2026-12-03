@@ -8,20 +8,21 @@ Alternef Digital Garden is a personal knowledge management system built on **Qua
 
 ## Commands
 
-| Task                        | Command                                                            |
-| --------------------------- | ------------------------------------------------------------------ |
-| Dev server (hot-reload)     | `bun quartz build --serve` or `npm run dev`                        |
-| Production build            | `bun quartz build` or `npm run build`                              |
-| Unit tests                  | `npm test`                                                         |
-| All E2E tests               | `npm run test:e2e`                                                 |
-| Single E2E test file        | `npx playwright test tests/e2e/<file>.spec.ts`                     |
-| E2E specific browser        | `npm run test:e2e:chrome` / `test:e2e:firefox` / `test:e2e:safari` |
-| E2E accessibility           | `npm run test:e2e:accessibility`                                   |
-| E2E performance             | `npm run test:e2e:performance`                                     |
-| E2E debug mode              | `npm run test:e2e:debug`                                           |
-| Type-check + format check   | `npm run check`                                                    |
-| Auto-format                 | `npm run format`                                                   |
-| Install Playwright browsers | `npm run test:e2e:install`                                         |
+| Task                        | Command                                                             |
+| --------------------------- | ------------------------------------------------------------------- |
+| Dev server (hot-reload)     | `bun quartz build --serve` or `npm run dev`                         |
+| Dev server for a Herdr pane | `nix develop -c bun run dev:live` (port 4380, prints `READY <url>`) |
+| Production build            | `bun quartz build` or `npm run build`                               |
+| Unit tests                  | `npm test`                                                          |
+| All E2E tests               | `npm run test:e2e`                                                  |
+| Single E2E test file        | `npx playwright test tests/e2e/<file>.spec.ts`                      |
+| E2E specific browser        | `npm run test:e2e:chrome` / `test:e2e:firefox` / `test:e2e:safari`  |
+| E2E accessibility           | `npm run test:e2e:accessibility`                                    |
+| E2E performance             | `npm run test:e2e:performance`                                      |
+| E2E debug mode              | `npm run test:e2e:debug`                                            |
+| Type-check + format check   | `npm run check`                                                     |
+| Auto-format                 | `npm run format`                                                    |
+| Install Playwright browsers | `npm run test:e2e:install`                                          |
 
 ## Toolchain
 
