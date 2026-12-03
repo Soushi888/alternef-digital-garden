@@ -6,7 +6,7 @@ aliases:
   - "development-patterns"
   - "Development Patterns"
 tags: ["programming", "software-development", "software-architecture", "design"]
-updated: 2026-05-24
+updated: 2026-12-03
 ---
 
 ## Overview
@@ -72,6 +72,7 @@ High-level strategies for system organization.
   - [[event-bus|Event Bus Pattern]]
   - [[hooks|Hooks]]
 - [[cqrs-pattern|CQRS Pattern]]
+- [[entity-component-system|Entity Component System (ECS)]]: entities as IDs, components as data, systems as logic over component queries
 - Microservices
 - Layered Architecture
 

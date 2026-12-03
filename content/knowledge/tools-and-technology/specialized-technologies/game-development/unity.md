@@ -6,7 +6,7 @@ aliases:
   - Unity Engine
   - Unity3D
 tags: ["game-development", "game-engine", "real-time-3d"]
-
+updated: 2026-12-03
 ---
 
 ## Overview
@@ -31,7 +31,7 @@ A single Unity project can be exported to over 20 platforms including Windows, m
 
 ### DOTS (Data-Oriented Technology Stack)
 
-Unity's modern high-performance path uses the Entity Component System (ECS), the C# Job System, and the Burst Compiler to deliver near-native performance for data-intensive simulations and large-scale games.
+Unity's modern high-performance path uses the [[entity-component-system|Entity Component System (ECS)]], the C# Job System, and the Burst Compiler to deliver near-native performance for data-intensive simulations and large-scale games.
 
 ### Visual Scripting
 

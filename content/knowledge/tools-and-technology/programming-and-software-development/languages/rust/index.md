@@ -1,7 +1,7 @@
 ---
 title: "Rust"
 date: 2025-02-15
-updated: 2026-09-22
+updated: 2026-12-03
 aliases:
   - rust
   - Rust
@@ -104,6 +104,7 @@ Despite these, Rust's long-term benefits in safety, performance, and maintainabi
 - [[axium|Axum]] - Web framework built on Tokio
 - [[loco|Loco]] - Rails-like web framework for Rust
 - [[slint-ui|Slint UI]] - Native GUI toolkit
+- [[bevy|Bevy]] - Data-driven game engine built on its own ECS
 
 ### WebAssembly
 
