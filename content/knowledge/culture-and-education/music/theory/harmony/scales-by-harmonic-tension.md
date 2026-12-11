@@ -59,7 +59,7 @@ flowchart LR
     D --> E["Chromatic<br/>no hierarchy"]
 ```
 
-From left to right, sonance rises steadily.
+From left to right, sonance rises overall, counting semitones and tritones together.
 Function does not: it peaks in the middle, with the minor scales that have a leading tone, and then collapses once the scale becomes symmetric.
 
 ## Key Points
