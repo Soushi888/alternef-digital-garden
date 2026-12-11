@@ -11,7 +11,7 @@ Command Query Responsibility Segregation (CQRS) is an architectural pattern that
 
 ## Overview
 
-CQRS takes its vocabulary from Bertrand Meyer's Command Query Separation (CQS) principle. CQS says every method should either be a command that performs an action or a query that returns data, never both; CQRS applies the same split to the conceptual model of a whole system. Martin Fowler credits [Greg Young](http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/) as the first person he heard describe the pattern.
+CQRS takes its vocabulary from Bertrand Meyer's Command Query Separation (CQS) principle. CQS says every method should either be a command that performs an action or a query that returns data, never both; CQRS applies the same split to a system's conceptual model, usually within one bounded context. Martin Fowler credits [Greg Young](http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/) as the first person he heard describe the pattern.
 
 ### Core Concepts
 
