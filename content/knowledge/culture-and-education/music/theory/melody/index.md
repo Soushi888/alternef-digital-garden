@@ -3,6 +3,7 @@ title: Melody
 description: "Music in horizontal space — contour, phrasing, scales, ornamentation, motif development, and the sequential unfolding of musical ideas."
 date: 2026-02-19
 tags: ["music-theory", "music", "melody"]
+updated: 2026-12-11
 
 ---
 
@@ -12,7 +13,7 @@ Melody is the dimension of music that organizes sound **sequentially** — the h
 
 *This section is growing. Future topics may include:*
 - Melodic contour and shape
-- Scales and modes
+- Scales and modes (see [[scales-by-harmonic-tension|Scales by Harmonic Tension]])
 - Phrasing and breath
 - Ornamentation and embellishment
 - Motif, theme, and development
