@@ -1,6 +1,7 @@
 ---
 title: "Algebraic Effects in Direct Style"
 date: 2026-11-10
+updated: 2026-12-11
 description: "Effect handlers as a direct-style alternative to monads: user-defined control flow with typed effects, and what it trades away, read through Unison abilities and Effect-TS."
 aliases:
   - "Algebraic Effects"
@@ -10,7 +11,7 @@ tags: ["programming", "functional-programming", "effect-ts", "programming-paradi
 draft: false
 ---
 
-The real power of monads is not purity for its own sake.
+The real power of [[monads|monads]] is not purity for its own sake.
 It is the ability to define control flow in user space: exceptions, async, cancellation, resource safety, dependency injection, all as ordinary data types and functions rather than as language features.
 Algebraic effects keep that power while letting the code read like ordinary sequential code.
 
@@ -77,6 +78,7 @@ Nothing published so far answers it.
 ## Related Topics
 
 - [[functional-programming|Functional Programming]]
+- [[monads|Monads]]
 - [[effect|Effect]]
 - [[functional-programming-with-fp-ts|Functional Programming with JavaScript and Effect]]
 - [[unison|Unison]]
