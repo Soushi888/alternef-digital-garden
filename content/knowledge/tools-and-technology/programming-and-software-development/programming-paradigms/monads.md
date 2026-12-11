@@ -105,9 +105,9 @@ That is the sense of "direct style" in that note's title.
 ## Monads Among Their Neighbours
 
 Monads are not the only structure for computations with effects.
-Applicative functors (which Conor McBride and Ross Paterson called idioms) and John Hughes's arrows are close relatives, and Wadler summarised the difference as "idioms are oblivious, arrows are meticulous, monads are promiscuous".
+Applicative functors (which Conor McBride and Ross Paterson called idioms) and John Hughes's arrows are close relatives, and Sam Lindley, Philip Wadler and Jeremy Yallop summarised the difference as "idioms are oblivious, arrows are meticulous, monads are promiscuous".
 A monad lets each step choose the next one from the result of the previous one, which is its power and also why its structure cannot be inspected before it runs.
-An applicative fixes the shape of the computation in advance, so a parser or a build system can analyse it without executing it: the "static control flow" that, according to the Unison documentation, effect handlers give up.
+An applicative fixes the shape of the computation in advance, so a parser or a build system can analyse it without executing it: the "static control flow" that, as the [[algebraic-effects|algebraic effects]] note explains, effect handlers give up.
 
 ## Related Topics
 
