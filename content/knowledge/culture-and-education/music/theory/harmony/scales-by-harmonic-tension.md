@@ -12,6 +12,10 @@ draft: false
 Scales can be ordered by how much tension they carry, from the pentatonics, which barely contain a dissonance, to the chromatic scale, which contains every interval at once.
 The ordering only makes sense once two kinds of tension are kept apart, the same two that [[harmonic-tension|Harmonic Tension]] separates for chords.
 
+![A seascape from calm to crystal: a gold star over still water with a five-star constellation, seven ships circling one star, a ship pulled toward a lighthouse over a broken wave, then a six-pointed lattice, a four-fold knot and a twelve-fold rose with no central light](scales-tension-spectrum.webp)
+
+*The spectrum as a seascape. Five stars for the pentatonics; one ship in seven rotations for the diatonic modes; a steeper sea, a missing step in the waves and a lighthouse for harmonic minor; then the gold center disappears into symmetric figures: six-fold for whole tone, four-fold for the diminished scale (it repeats every minor third), twelve-fold for chromatic.*
+
 ## Two Dimensions
 
 - **Sonance (sensory dissonance)**: how many sharp intervals the scale contains, mainly semitones and tritones, plus the augmented second.
@@ -94,6 +98,7 @@ On the right there is sonance (roughness) and ambiguity (no point of reference),
 - [[harmonic-tension|Harmonic Tension]]: functions, degree stability, tendency tones and the physics of consonance
 - [[knowledge/culture-and-education/music/theory/harmony/index|Harmony]]: parent topic
 - [[knowledge/culture-and-education/music/theory/melody/index|Melody]]: scales as melodic material
+- [[cymatics-and-sound-geometry|Cymatics and Sound Geometry]]: where the lattice imagery comes from, and its limits
 - [[nuevo-tango|Nuevo Tango]]: jazz harmony and dissonance in tango
 
 ## References

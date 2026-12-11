@@ -15,6 +15,10 @@ In tonal music that need has a direction: everything leans, more or less strongl
 This note describes how the tonal system distributes that pull across functions, scale degrees and chord tensions, and separates it from acoustic dissonance, which is a different quantity.
 Its companion, [[scales-by-harmonic-tension|Scales by Harmonic Tension]], applies the same ideas to whole scales and modes.
 
+![The key as a star chart: the tonic 1 as a sun, the other degrees on orbits that dim outward, the leading tone 7 as a comet pulled toward the sun, and gold threads for the half-step resolutions 7 to 1 and 4 to 3](harmonic-tension-gravity.webp)
+
+*The key as a star chart. The tonic is the sun; 5 and 3 orbit close and bright, the other degrees farther and dimmer. The leading tone 7 is a comet on the outer orbit. A gold line runs from 7 through the sun to 4, the dominant's tritone, and 4 hangs on a short thread down to 3: the two half-step resolutions.*
+
 ## Key Concepts
 
 - **Function**: the role a chord plays relative to the tonic (rest, preparation, drive to resolve).
@@ -138,6 +142,7 @@ It is also the thread that runs from the Pythagorean monochord of the [[quadrivi
 - [[scales-by-harmonic-tension|Scales by Harmonic Tension]]: the same ideas applied to scales and modes
 - [[knowledge/culture-and-education/music/theory/harmony/index|Harmony]]: parent topic
 - [[knowledge/culture-and-education/music/theory/melody/index|Melody]]: tendency tones shape melodic lines
+- [[cymatics-and-sound-geometry|Cymatics and Sound Geometry]]: frequency ratios made visible
 - [[quadrivium|Quadrivium]]: music as ratio in the classical liberal arts
 - [[nuevo-tango|Nuevo Tango]]: Piazzolla's jazz-colored dissonances in practice
 
