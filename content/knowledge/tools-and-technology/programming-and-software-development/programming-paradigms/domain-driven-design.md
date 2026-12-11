@@ -1,6 +1,7 @@
 ---
 title: Domain-Driven Design (DDD)
 date: 2025-08-04
+updated: 2026-12-11
 description: A software development approach that focuses on modeling software to match a domain according to input from domain experts.
 tags: ["domain-driven-design", "programming-paradigms", "software-architecture", "software-development"]
 
@@ -128,7 +129,7 @@ Isolating the core business logic from external concerns through ports and adapt
 
 ### CQRS (Command Query Responsibility Segregation)
 
-Separating read and write operations, often with different models optimized for each.
+Separating read and write operations, often with different models optimized for each; see [[cqrs-pattern|CQRS Pattern]].
 
 ### Event Sourcing
 
