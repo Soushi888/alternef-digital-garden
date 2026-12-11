@@ -13,7 +13,7 @@ draft: false
 
 Cymatics is the study of vibration made visible.
 Set a plate, a membrane or a liquid vibrating, scatter sand, powder or light across it, and the motion organizes the material into figures: lines, grids, rosettes, hexagons.
-The word comes from the Greek *kyma*, wave, and was coined by the Swiss physician Hans Jenny, but the experiments behind it are two centuries older.
+The word comes from the Greek *kyma*, wave, and was coined by the Swiss physician Hans Jenny, but the experiments behind it are nearly two centuries older.
 
 ![Three experiments on one engraved plate: five bowed square brass plates whose sand figures grow more intricate from left to right, a two-pendulum harmonograph tracing a closed looping figure, and a dish of water vibrating into hexagonal ripples](cymatics-sound-made-visible.webp)
 

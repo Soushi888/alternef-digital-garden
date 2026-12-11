@@ -102,7 +102,7 @@ The altered tensions read as follows:
 - **b13**: a minor thirteenth, the same pitch as the minor sixth (or augmented fifth).
 
 On G7 in C, three of the alterations sit a half step from a note of the tonic chord: b9 (Ab) above G, #11 (C#) above C, and b13 (Eb) below E.
-That is why they intensify the pull toward I rather than weakening it.
+That is why they tend to intensify the pull toward I rather than weaken it.
 #9 (A#, heard as Bb) is the exception: it sits a whole step from C and a half step from no note of C E G, so it colours the chord, the blues clash, without a half-step resolution of its own.
 
 ## Tension Is Not Dissonance
@@ -113,8 +113,8 @@ Two quantities are easy to confuse:
 - **Harmonic (functional) tension**: how strongly a sound needs to resolve, a property of its place in the key.
 
 They come apart readily.
-Cmaj7 (C E G B) contains a major seventh, an inverted half step, and is usually heard as rougher than G7 (G B D F), whose sharpest interval is a tritone.
-Yet Cmaj7 is a perfectly good final chord, and G7 is the chord that cannot end a piece.
+Cmaj7 (C E G B) contains a major seventh, the inversion of a half step and one of the roughest intervals, yet it is a perfectly good final chord.
+G7 (G B D F) holds the B to F tritone, and it is the chord that cannot end a piece.
 Lerdahl and Krumhansl's model of tonal tension keeps the two apart for this reason: it adds a "surface tension" term for roughness and dissonance to the tension that comes from position in pitch space.
 
 ## Physical Basis
