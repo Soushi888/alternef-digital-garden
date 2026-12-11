@@ -6,7 +6,7 @@ aliases:
   - "Monad"
   - "Monade"
   - "Monadic Style"
-tags: ["programming", "functional-programming", "programming-paradigms", "effect-ts", "mathematics"]
+tags: ["programming", "functional-programming", "programming-paradigms", "mathematics"]
 draft: false
 ---
 
@@ -30,7 +30,7 @@ The code that chains the steps is the same in each case; only the monad changes.
 ## Origin
 
 Eugenio Moggi introduced monads to computer science to give a semantics to programming languages with effects.
-His insight was that a program is not just a function from values to values but a transformation that produces *computations* on those values, and that monads from category theory are the structure that represents those computations ("Notions of computation and monads", *Information and Computation* 93(1), 1991, after a 1989 conference paper).
+His insight was that a program is not just a function from values to values but a transformation that produces *computations* on those values, and that monads from category theory are the structure that represents those computations ("Notions of computation and monads", *Information and Computation* 93(1), 1991, after the 1989 conference paper "Computational lambda-calculus and monads").
 
 Philip Wadler then turned Moggi's semantic tool into a programming technique.
 His papers, "The essence of functional programming" (POPL 1992) and the lecture notes "Monads for functional programming", show monads simulating effects found in other languages, "such as global state, exception handling, output, or non-determinism", inside a pure language.
@@ -81,7 +81,7 @@ const flatMap = <A, B>(oa: Option<A>, f: (a: A) => Option<B>): Option<B> =>
   oa.tag === "none" ? oa : f(oa.value)
 
 const safeDiv = (a: number, b: number): Option<number> =>
-  b === 0 ? none : some(Math.trunc(a / b))
+  b === 0 ? none : some(Math.floor(a / b))
 
 const calc = (a: number, b: number, c: number) =>
   flatMap(safeDiv(a, b), (x) => flatMap(safeDiv(x, c), (y) => some(x + y)))
@@ -123,6 +123,7 @@ An applicative fixes the shape of the computation in advance, so a parser or a b
 ## References
 
 - Eugenio Moggi, ["Notions of computation and monads"](https://doi.org/10.1016/0890-5401(91)90052-4), *Information and Computation* 93(1): 55-92, 1991
+- Eugenio Moggi, "Computational lambda-calculus and monads", *Proceedings of the Fourth Annual Symposium on Logic in Computer Science*, 1989
 - Philip Wadler, [Monads, Arrows, and Idioms](https://homepages.inf.ed.ac.uk/wadler/topics/monads.html) (his page collecting "Monads for functional programming", "The essence of functional programming" and related papers)
 - [Control.Monad, Haskell base library documentation](https://hackage.haskell.org/package/base/docs/Control-Monad.html) (the monad laws)
 - [Monad (functional programming), Wikipedia](https://en.wikipedia.org/wiki/Monad_(functional_programming))
