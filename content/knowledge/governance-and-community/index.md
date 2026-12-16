@@ -48,6 +48,7 @@ Networked, platform-independent infrastructures and methods for organizing colle
 - [[sociocracy-3|Sociocracy 3.0]] - Consent-based social technology for agile, effective collaborative governance
 - [[agent-centric-architecture|Agent-centric Architectures]] - Systems designed around individual agents rather than a shared global ledger
 - [[validation-rules-as-interpretive-membrane|Validation Rules as Interpretive Membrane]] - Why writing a network's validation rules is a constitutional act, read across exegesis, SHACL, and Holochain
+- [[human-first-ground-and-collaborative-membranes|Human-First Ground and Collaborative Membranes]] - A human-first, local-first ground that stands alone, with intelligence and collaboration as optional membranes laid over it
 
 ### 4. Collective Intelligence and Complexity
 How coordinated intelligence and robust order emerge from many interacting agents without central control.
