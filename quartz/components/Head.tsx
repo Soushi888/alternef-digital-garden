@@ -5,9 +5,11 @@ import { googleFontHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import satori, { SatoriOptions } from "satori"
 import fs from "fs"
+import nodePath from "path"
 import sharp from "sharp"
 import { ImageOptions, SocialImageOptions, getSatoriFont, defaultImage } from "../util/og"
 import { unescapeHTML } from "../util/escape"
+import { DEFAULT_PREVIEW, isPreviewable, pagePreview, previewPath } from "../util/socialPreview"
 
 /**
  * Generates social image (OG/twitter standard) and saves it as `.webp` inside the public folder
@@ -53,6 +55,7 @@ export default (() => {
     fileData,
     externalResources,
     ctx,
+    tree,
   }: QuartzComponentProps) => {
     // Initialize options if not set
     if (!fullOptions) {
@@ -123,7 +126,9 @@ export default (() => {
 
     const iconPath = joinSegments(baseDir, "static/icon.png")
 
-    const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
+    const ogImageDefaultPath = `https://${cfg.baseUrl}/${DEFAULT_PREVIEW}`
+    // The page's own first image, resized by the SocialPreviews emitter
+    const pageImage = pagePreview(fileData.slug!, tree, new Set(ctx.allSlugs.filter(isPreviewable)))
     // "static/social-images/slug-filename.md.webp"
     const ogImageGeneratedPath = `https://${cfg.baseUrl}/${fileDir.replace(
       `${ctx.argv.output}/`,
@@ -145,10 +150,17 @@ export default (() => {
       ogImagePath = ogImageDefaultPath
     }
 
+    if (pageImage) {
+      ogImagePath = encodeURI(`https://${cfg.baseUrl}/${previewPath(pageImage)}`)
+    }
+
     // Override with frontmatter url if existing
     if (frontmatterImgUrl) {
       ogImagePath = `https://${cfg.baseUrl}/static/${frontmatterImgUrl}`
     }
+
+    const isDefaultImage = ogImagePath === ogImageDefaultPath
+    const imageType = nodePath.extname(ogImagePath).slice(1).toLowerCase().replace("jpg", "jpeg")
 
     // Url of current page
     const socialUrl =
@@ -175,10 +187,10 @@ export default (() => {
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
         <meta property="og:description" content={description} />
-        <meta property="og:image:type" content={`image/${extension}`} />
+        <meta property="og:image:type" content={`image/${imageType}`} />
         <meta property="og:image:alt" content={description} />
-        {/* Dont set width and height if unknown (when using custom frontmatter image) */}
-        {!frontmatterImgUrl && (
+        {/* Dont set width and height if unknown (a page's own image or a custom frontmatter image) */}
+        {(isDefaultImage || (cfg.generateSocialImages && !pageImage && !frontmatterImgUrl)) && (
           <>
             <meta property="og:image:width" content={fullOptions.width.toString()} />
             <meta property="og:image:height" content={fullOptions.height.toString()} />

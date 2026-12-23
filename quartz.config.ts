@@ -89,6 +89,7 @@ const config: QuartzConfig = {
       }),
       Plugin.Assets(),
       Plugin.Static(),
+      Plugin.SocialPreviews(),
       Plugin.NotFoundPage(),
     ],
   },
